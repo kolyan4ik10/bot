@@ -4,7 +4,7 @@ import random
 from bot_logic import gen_pass
 import time, threading, schedule
 
-token = "8470633991:AAFqY40AJoIkzkG83StDBMxld5RD7FA6OTg"
+token = 
 
 
 bot = telebot.TeleBot(token)
@@ -65,4 +65,5 @@ if __name__ == '__main__':
 def echo_all(message):
     bot.reply_to(message, message.text)
     
+
 bot.polling()
